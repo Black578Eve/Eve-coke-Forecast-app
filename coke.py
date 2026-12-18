@@ -3,7 +3,7 @@ from sklearn.tree import DecisionTreeRegressor
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
-st.title("Coke Forecast")
+st.title("Eve's Coke Forecast")
 st.write("How many Coke will we sell today? - @Black578Eve")
 
 # X = [price, hot_weather]
