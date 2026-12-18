@@ -38,15 +38,3 @@ hot = st.selectbox("Hot weather today?", [0, 1], format_func=lambda x: "Yes" if 
 if st.button("Forecast"):
     result = model.predict([[price, hot]])[0]
     st.success(f"We will sell about {int(result)} Coke today")
-
-if st.button("Predict"):
-   if minutes == 0:
-        st.error("Customer will NOT buy - 0 minutes spent")
-    elif clicks == 0:
-        st.error("Customer will NOT buy - 0 clicks")
-    else:
-        result = model.predict([[minutes, clicks]])[0]
-        if result == 1:
-            st.success("Customer WILL buy")
-        else:
-            st.error("Customer will NOT buy")
